@@ -1,30 +1,30 @@
-<h1 align="center">Pham Dang Hoang Thien</h1>
-<p align="center">IT Student • ML Learner • Aspiring Research</p>
+### Pham Dang Hoang Thien
+
+Undergraduate Student in Software Engineering @ UMT · Aspiring Researcher in Educational Technology & Machine Learning
+
+[LinkedIn](https://www.linkedin.com/in/thienpdh/) · [HackerRank](https://www.hackerrank.com/profile/artisthelios) · [Email](mailto:your-email@example.com)
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="1px" />
+
+#### Research Interests
+- **Educational Data Mining & Knowledge Tracing:** Student dropout prediction, early warning systems, and learner modeling.
+- **Applied Machine Learning & Explainable AI (XAI):** Interpretable models for educational decision-making and document processing.
+- **Interdisciplinary Science:** Educational policy, digital teacher workload, student voice, and digital university governance.
+
+#### Publications & Presentations
+- **Predicting Student Dropout Risk Using Machine Learning Models and Multi-Level Economic Consequence Synthesis**  
+  *Oral Presenter*, 15th Scientific Conference (Educational Technology & Integrated Sciences Sub-conference), VNUHCM – University of Science, Nov. 2026.
+
+#### Working Papers & Theoretical Research
+- **The Regime of Recognition: Why Faster After-Hours Parent Messaging Remains Invisible in Teachers’ Formal Workload**  
+  *Research Project*, *Future Learning with AI: Higher Education Learning Innovation* (First Cohort of Learning Experience Ambassadors), School of Education, Tsinghua University, Oct. 2026.
+- **Ho Chi Minh’s Thought on Democracy and People’s Mastery: A Theoretical Basis for Analyzing Student Voice in Digital University Governance**  
+  *Coursework Research Paper*, University of Management and Technology Ho Chi Minh City, Nov. 2026.
+
+#### Technical Stack
+- **Languages:** Python, C++, TypeScript, JavaScript, SQL
+- **ML & Data:** PyTorch / Scikit-learn, Pandas, NumPy, Jupyter
+- **Engineering & Tools:** PostgreSQL, Node.js, Docker, Linux (Ubuntu), LaTeX
 
 ---
-
-### 👨‍💻 About Me
-- 🌱 Currently learning: **Machine Learning, Deep Learning**
-- 📫 LinkedIn: https://www.linkedin.com/in/thienpdh/
-- 🐞 HackerRank: https://www.hackerrank.com/profile/artisthelios
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=30363d&height=1&section=header" width="100%"/>
-
-### 🧰 Tech Stack
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Handlebars.js](https://img.shields.io/badge/Handlebars.js-f0772b?style=flat&logo=handlebarsdotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Knex.js](https://img.shields.io/badge/Knex.js-D26B38)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat&logo=cisco&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-%23008080.svg?style=flat&logo=latex&logoColor=white)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=30363d&height=1&section=header" width="100%"/>
-
+<p align="right"><sub><i>Last updated: December 2026</i></sub></p>
