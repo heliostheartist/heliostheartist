@@ -1,8 +1,11 @@
 ### Pham Dang Hoang Thien
 
-Undergraduate Student in Software Engineering @ UMT · Aspiring Researcher in Educational Technology & Machine Learning
+Undergraduate Student in Software Engineering @ UMT  
+Aspiring Researcher in Educational Technology, Machine Learning & Interdisciplinary Science
 
-[LinkedIn](https://www.linkedin.com/in/thienpdh/) · [HackerRank](https://www.hackerrank.com/profile/artisthelios) · [Email](mailto:your-email@example.com)
+**LinkedIn:** https://www.linkedin.com/in/thienpdh/  
+**HackerRank:** https://www.hackerrank.com/profile/artisthelios  
+**Email:** hoangthien312006@gmail.com
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" height="1px" />
 
